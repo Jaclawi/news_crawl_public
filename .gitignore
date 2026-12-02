@@ -1,0 +1,15 @@
+# Testing database
+scraper_test.db
+
+# Derelict files
+derelict/
+
+# Database files
+scraper.db
+scraper_backup.db
+
+# Pychache folder
+__pycache__/
+
+# Environments folder
+ncrawl-venv/
